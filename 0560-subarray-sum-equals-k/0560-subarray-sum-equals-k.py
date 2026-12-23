@@ -11,7 +11,7 @@ class Solution(object):
         for num in nums:
             preSum += num
             count += s.get(preSum - k, 0)
-            s[preSum] = s.get(preSum,0)+1
+            s[preSum] = s.get(preSum, 0)+1
         return count
 
 # Synced seamlessly with LeetHub Pro
