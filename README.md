@@ -13,6 +13,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0136-single-number) |
 | [0190-reverse-bits](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0190-reverse-bits) |
 | [0191-number-of-1-bits](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0191-number-of-1-bits) |
@@ -107,6 +108,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0049-group-anagrams](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0073-set-matrix-zeroes) |
+| [0078-subsets](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0078-subsets) |
 | [0118-pascals-triangle](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0119-pascals-triangle-ii) |
 | [0128-longest-consecutive-sequence](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0128-longest-consecutive-sequence) |
@@ -154,6 +156,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0078-subsets) |
 | [0257-binary-tree-paths](https://github.com/ThoratSoham/LeetCode-Questions/tree/master/0257-binary-tree-paths) |
 ## Tree
 |  |
