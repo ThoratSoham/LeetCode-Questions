@@ -9,14 +9,11 @@ class Solution(object):
         :type head: Optional[ListNode]
         :rtype: Optional[ListNode]
         """
-        
         prev = None
         curr = head
-
-        while curr:
+        while curr is not None:
             nxt = curr.next
             curr.next = prev
             prev = curr
             curr = nxt
-
         return prev
