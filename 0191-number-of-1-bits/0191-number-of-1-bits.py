@@ -4,4 +4,9 @@ class Solution(object):
         :type n: int
         :rtype: int
         """
-        return bin(n).count("1")
+        count = 0
+        code = bin(n)
+        for i in code:
+            if i == '1':
+                count+=1
+        return count
